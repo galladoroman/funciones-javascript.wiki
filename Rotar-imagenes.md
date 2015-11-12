@@ -1,3 +1,4 @@
+```html
 <html>
 
 <head>
@@ -259,3 +260,4 @@ function start_rotarImagenes()
 </body>
 
 </html>
+```
